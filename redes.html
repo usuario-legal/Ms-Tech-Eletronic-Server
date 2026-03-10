@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Serviços de Redes - MS Tech Eletronic</title>
+  <meta name="description" content="Instalação, configuração, reparo e segurança de redes – Beira">
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="assets/css/main.css" rel="stylesheet">
+  <style>
+    body { font-family: 'Open Sans', sans-serif; background: #f8f9fa; }
+    .service-hero { background: linear-gradient(135deg, #0d6efd 0%, #6610f2 100%); color: white; padding: 80px 0 60px; text-align: center; }
+    .service-hero h1 { font-size: 2.8rem; font-weight: 700; margin-bottom: 1rem; }
+    .service-hero p { font-size: 1.2rem; opacity: 0.95; max-width: 700px; margin: 0 auto; }
+    .pricing-section { padding: 60px 0; }
+    .price-table { width: 100%; border-collapse: separate; border-spacing: 0 12px; background: white; border-radius: 16px; overflow: hidden; box-shadow: 0 10px 30px rgba(0,0,0,0.08); }
+    .price-table thead th { background: #0d6efd; color: white; padding: 18px 20px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.5px; }
+    .price-table tbody tr { background: white; transition: all 0.25s ease; box-shadow: 0 2px 8px rgba(0,0,0,0.04); }
+    .price-table tbody tr:hover { transform: translateY(-4px); box-shadow: 0 12px 30px rgba(0,0,0,0.1); }
+    .price-table td { padding: 18px 20px; vertical-align: middle; border-top: 1px solid #eee; }
+    .price-table td:first-child { font-weight: 600; color: #212529; }
+    .service-whatsapp-btn { background: #25D366; color: white; border: none; padding: 8px 16px; border-radius: 30px; font-size: 0.95rem; display: inline-flex; align-items: center; gap: 6px; transition: all 0.25s; white-space: nowrap; }
+    .service-whatsapp-btn:hover { background: #20b858; transform: scale(1.05); }
+    .cta-btn { display: inline-flex; align-items: center; background: #25D366; color: white !important; font-size: 1.15rem; font-weight: 600; padding: 16px 36px; border-radius: 50px; text-decoration: none; box-shadow: 0 6px 20px rgba(37,213,102,0.3); transition: all 0.3s ease; }
+    .cta-btn:hover { background: #20b858; transform: translateY(-4px); box-shadow: 0 12px 30px rgba(37,213,102,0.45); }
+    .social-float-container { position: fixed; bottom: 25px; right: 25px; display: flex; flex-direction: column; gap: 18px; z-index: 9999; }
+    .social-float { width: 65px; height: 65px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 30px; color: white; box-shadow: 0 8px 25px rgba(0,0,0,0.3); transition: all 0.3s ease; text-decoration: none; }
+    .social-float:hover { transform: translateY(-6px) scale(1.12); box-shadow: 0 15px 40px rgba(0,0,0,0.45); }
+    .whatsapp-float { background: #25D366; }
+    .whatsapp-float::after { content: ''; position: absolute; inset: 0; border-radius: 50%; background: rgba(37,213,102,0.35); animation: pulse 2.2s infinite; }
+    @keyframes pulse { 0% { transform: scale(1); opacity: 1; } 100% { transform: scale(1.6); opacity: 0; } }
+    .facebook-float { background: #1877F2; }
+    .youtube-float { background: #FF0000; }
+    @media (max-width: 768px) { .social-float-container { right: 20px; bottom: 20px; gap: 14px; } .social-float { width: 55px; height: 55px; font-size: 26px; } }
+  </style>
+</head>
+<body>
+  <header class="header sticky-top bg-white shadow-sm">
+    <div class="container">
+      <div class="d-flex align-items-center justify-content-between py-3">
+        <a href="index.html" class="logo fw-bold fs-4 text-primary">MS Tech Eletronic</a>
+        <nav>
+          <a href="index.html#services" class="mx-3 text-dark text-decoration-none">Voltar aos Serviços</a>
+        </nav>
+      </div>
+    </div>
+  </header>
+  <section class="service-hero">
+    <div class="container">
+      <h1>Serviços de Redes</h1>
+      <p>Instalação, configuração, reparo, segurança e otimização de redes Wi-Fi, cabeadas e corporativas. Problemas de conexão? Temos a solução!</p>
+    </div>
+  </section>
+  <section class="pricing-section">
+    <div class="container">
+      <div class="text-center mb-5">
+        <h2 class="fw-bold">Serviços e Preços Aproximados</h2>
+        <p class="text-muted">Clica no botão verde para pedir exatamente esse serviço no WhatsApp</p>
+      </div>
+      <table class="price-table mx-auto">
+        <thead>
+          <tr>
+            <th>Serviço</th>
+            <th>Descrição</th>
+            <th>Preço (MZN)</th>
+            <th style="width: 140px; text-align: center;">Pedir</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Configuração de roteadores Wi-Fi</td>
+            <td>Instalação e setup completo (casa/escritório)</td>
+            <td>800 – 2.500</td>
+            <td style="text-align: center;">
+              <a href="https://wa.me/258865290079?text=Olá!%20Quero%20configurar%20o%20meu%20roteador%20Wi-Fi.%20Modelo:%20..." class="service-whatsapp-btn" target="_blank"><i class="bi bi-whatsapp"></i> Pedir</a>
+            </td>
+          </tr>
+          <tr>
+            <td>Configuração de redes cabeadas (LAN)</td>
+            <td>Cabeamento CAT5e/CAT6 + pontos ethernet</td>
+            <td>1.500 – 8.000</td>
+            <td style="text-align: center;">
+              <a href="https://wa.me/258865290079?text=Olá!%20Quero%20instalar%20rede%20cabeada.%20Quantos%20pontos:%20..." class="service-whatsapp-btn" target="_blank"><i class="bi bi-whatsapp"></i> Pedir</a>
+            </td>
+          </tr>
+          <tr>
+            <td>Configuração de redes mesh / repetidores</td>
+            <td>Extensão de sinal com mesh ou range extenders</td>
+            <td>1.200 – 6.500</td>
+            <td style="text-align: center;">
+              <a href="https://wa.me/258865290079?text=Olá!%20Quero%20configurar%20rede%20mesh%20ou%20repetidores.%20Tamanho%20da%20área:%20..." class="service-whatsapp-btn" target="_blank"><i class="bi bi-whatsapp"></i> Pedir</a>
+            </td>
+          </tr>
+          <tr>
+            <td>Configuração de VLAN</td>
+            <td>Redes segmentadas para empresas</td>
+            <td>2.500 – 9.000</td>
+            <td style="text-align: center;">
+              <a href="https://wa.me/258865290079?text=Olá!%20Preciso%20de%20configurar%20VLAN%20na%20rede%20corporativa." class="service-whatsapp-btn" target="_blank"><i class="bi bi-whatsapp"></i> Pedir</a>
+            </td>
+          </tr>
+          <tr>
+            <td>Conexão de internet residencial/empresarial</td>
+            <td>Setup completo com provedor (PPPoE, IP fixo, etc.)</td>
+            <td>900 – 3.500</td>
+            <td style="text-align: center;">
+              <a href="https://wa.me/258865290079?text=Olá!%20Quero%20configurar%20a%20minha%20internet.%20Provedor:%20..." class="service-whatsapp-btn" target="_blank"><i class="bi bi-whatsapp"></i> Pedir</a>
+            </td>
+          </tr>
+          <tr>
+            <td>Configuração de modem/ONT + DNS</td>
+            <td>Modem, ONT, DNS personalizado, etc.</td>
+            <td>700 – 2.800</td>
+            <td style="text-align: center;">
+              <a href="https://wa.me/258865290079?text=Olá!%20Preciso%20configurar%20modem/ONT%20e%20DNS." class="service-whatsapp-btn" target="_blank"><i class="bi bi-whatsapp"></i> Pedir</a>
+            </td>
+          </tr>
+          <tr>
+            <td>Diagnóstico de falhas de conexão</td>
+            <td>Análise completa de rede e lentidão</td>
+            <td>600 – 2.200</td>
+            <td style="text-align: center;">
+              <a href="https://wa.me/258865290079?text=Olá!%20A%20minha%20rede%20está%20com%20problemas.%20Quero%20diagnóstico." class="service-whatsapp-btn" target="_blank"><i class="bi bi-whatsapp"></i> Pedir</a>
+            </td>
+          </tr>
+          <tr>
+            <td>Troca / reparo de cabos de rede</td>
+            <td>CAT5, CAT6, fibra – reparo ou substituição</td>
+            <td>1.000 – 7.000</td>
+            <td style="text-align: center;">
+              <a href="https://wa.me/258865290079?text=Olá!%20Preciso%20trocar%20ou%20reparar%20cabos%20de%20rede." class="service-whatsapp-btn" target="_blank"><i class="bi bi-whatsapp"></i> Pedir</a>
+            </td>
+          </tr>
+          <tr>
+            <td>Configuração de firewall e VPN</td>
+            <td>Regras de segurança + VPN residencial/empresarial</td>
+            <td>1.800 – 7.500</td>
+            <td style="text-align: center;">
+              <a href="https://wa.me/258865290079?text=Olá!%20Quero%20configurar%20firewall%20e%20VPN." class="service-whatsapp-btn" target="_blank"><i class="bi bi-whatsapp"></i> Pedir</a>
+            </td>
+          </tr>
+          <tr>
+            <td>Controle de acesso e bloqueio de sites</td>
+            <td>MAC filtering, parental control, filtro de conteúdo</td>
+            <td>1.000 – 4.000</td>
+            <td style="text-align: center;">
+              <a href="https://wa.me/258865290079?text=Olá!%20Quero%20bloquear%20sites%20e%20controlar%20acesso%20na%20rede." class="service-whatsapp-btn" target="_blank"><i class="bi bi-whatsapp"></i> Pedir</a>
+            </td>
+          </tr>
+          <tr>
+            <td>Configuração de QoS e monitoramento</td>
+            <td>Priorização de tráfego + monitoramento básico</td>
+            <td>1.500 – 5.000</td>
+            <td style="text-align: center;">
+              <a href="https://wa.me/258865290079?text=Olá!%20Quero%20configurar%20QoS%20e%20monitorar%20a%20rede." class="service-whatsapp-btn" target="_blank"><i class="bi bi-whatsapp"></i> Pedir</a>
+            </td>
+          </tr>
+          <tr>
+            <td>Instalação de servidores (arquivos, DNS, AD)</td>
+            <td>Servidores internos, compartilhamento, backup</td>
+            <td>4.000 – 15.000</td>
+            <td style="text-align: center;">
+              <a href="https://wa.me/258865290079?text=Olá!%20Quero%20instalar%20e%20configurar%20servidor%20de%20arquivos/DNS/AD." class="service-whatsapp-btn" target="_blank"><i class="bi bi-whatsapp"></i> Pedir</a>
+            </td>
+          </tr>
+          <tr>
+            <td>Configuração Wi-Fi 6 / análise de sinal</td>
+            <td>Wi-Fi avançado, posicionamento, access points</td>
+            <td>2.000 – 8.000</td>
+            <td style="text-align: center;">
+              <a href="https://wa.me/258865290079?text=Olá!%20Quero%20configurar%20Wi-Fi%206%20e%20analisar%20sinal." class="service-whatsapp-btn" target="_blank"><i class="bi bi-whatsapp"></i> Pedir</a>
+            </td>
+          </tr>
+          <tr>
+            <td>Cabeamento estruturado corporativo</td>
+            <td>Rack, patch panel, switch + múltiplos pontos</td>
+            <td>5.000 – 25.000</td>
+            <td style="text-align: center;">
+              <a href="https://wa.me/258865290079?text=Olá!%20Preciso%20de%20cabeamento%20estruturado%20corporativo.%20Quantos%20pontos:%20..." class="service-whatsapp-btn" target="_blank"><i class="bi bi-whatsapp"></i> Pedir</a>
+            </td>
+          </tr>
+          <tr>
+            <td>Configuração de CFTV / câmeras IP</td>
+            <td>Instalação e integração na rede</td>
+            <td>2.500 – 12.000</td>
+            <td style="text-align: center;">
+              <a href="https://wa.me/258865290079?text=Olá!%20Quero%20configurar%20CFTV%20ou%20câmeras%20IP%20na%20rede." class="service-whatsapp-btn" target="_blank"><i class="bi bi-whatsapp"></i> Pedir</a>
+            </td>
+          </tr>
+          <tr>
+            <td>Reset / recuperação de equipamentos de rede</td>
+            <td>Reset de roteadores, switches, modems + backup</td>
+            <td>800 – 3.000</td>
+            <td style="text-align: center;">
+              <a href="https://wa.me/258865290079?text=Olá!%20O%20meu%20equipamento%20de%20rede%20está%20travado.%20Quero%20reset/recuperação." class="service-whatsapp-btn" target="_blank"><i class="bi bi-whatsapp"></i> Pedir</a>
+            </td>
+          </tr>
+          <tr>
+            <td>Consultoria e otimização de rede</td>
+            <td>Análise e plano de expansão/melhoria</td>
+            <td>1.500 – 6.000</td>
+            <td style="text-align: center;">
+              <a href="https://wa.me/258865290079?text=Olá!%20Quero%20consultoria%20para%20otimizar%20ou%20expandir%20a%20minha%20rede." class="service-whatsapp-btn" target="_blank"><i class="bi bi-whatsapp"></i> Pedir</a>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+      <div class="text-center mt-5 pt-4">
+        <a href="https://wa.me/258865290079?text=Olá!%20Estou%20a%20ver%20a%20página%20de%20serviços%20de%20redes%20e%20quero%20falar%20sobre%20um%20serviço..." class="cta-btn shadow-lg">
+          <i class="bi bi-whatsapp me-2 fs-4"></i> Falar de Forma Geral / Dúvidas
+        </a>
+      </div>
+    </div>
+  </section>
+  <footer class="bg-dark text-white text-center py-4">
+    <p class="mb-0">© 2025 MS Tech Eletronic – Beira, Sofala, Moçambique</p>
+    <p class="mt-2"><a href="mailto:mstecheletronic@gmail.com" class="text-white">mstecheletronic@gmail.com</a> • +258 86 529 0079</p>
+  </footer>
+  <div class="social-float-container">
+    <a href="https://wa.me/258865290079?text=Olá!%20Redes..." class="social-float whatsapp-float" target="_blank"><i class="bi bi-whatsapp"></i></a>
+    <a href="https://www.facebook.com/MsTechEletronicServer" class="social-float facebook-float" target="_blank"><i class="bi bi-facebook"></i></a>
+    <a href="https://www.youtube.com/@MsTechEletronic" class="social-float youtube-float" target="_blank"><i class="bi bi-youtube"></i></a>
+  </div>
+  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
